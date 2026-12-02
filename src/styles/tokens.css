@@ -1,0 +1,63 @@
+:root {
+  /* FlytBase Brand System v1 — Charcoal Dark Base */
+  --bg-charcoal: #1A1A1A;
+  --bg-surface: #242424;
+  --bg-elevated: #2E2E2E;
+  --bg-overlay: rgba(20, 20, 20, 0.92);
+
+  --border-subtle: #323232;
+  --border-default: #3D3D3D;
+  --border-strong: #525252;
+
+  --text-muted: #767676;
+  --text-secondary: #999999;
+  --text-body: #D6D6D6;
+  --text-heading: #F0F0F0;
+
+  /* Sole Brand Accent */
+  --signal-orange: #D95B28;
+  --signal-orange-hover: #E56A37;
+  --signal-orange-soft: rgba(217, 91, 40, 0.14);
+  --signal-orange-border: rgba(217, 91, 40, 0.45);
+
+  /* Light Base (Cool Gray) for inverted technical sheets */
+  --light-bg: #F5F5F7;
+  --light-surface: #FFFFFF;
+  --light-border: #DDDFE3;
+  --light-text-secondary: #555555;
+  --light-text-primary: #111111;
+
+  /* Functional Status Colors — Never decorative */
+  --status-success: #3A7A65;
+  --status-success-bg: rgba(58, 122, 101, 0.16);
+  --status-info: #3E6F9E;
+  --status-info-bg: rgba(62, 111, 158, 0.16);
+  --status-warning: #D9A441;
+  --status-warning-bg: rgba(217, 164, 65, 0.16);
+  --status-error: #F43F5E;
+  --status-error-bg: rgba(244, 63, 94, 0.16);
+
+  /* Typography */
+  --font-display: 'Lora', Georgia, serif;
+  --font-sans: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Square-edged industrial geometry */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  --nav-height: 56px;
+}
